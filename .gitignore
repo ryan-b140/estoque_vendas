@@ -1,0 +1,5 @@
+dados.json
+dados.json.bak
+dados.json.tmp
+__pycache__/
+*.pyc
